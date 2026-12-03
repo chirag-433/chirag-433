@@ -9,7 +9,7 @@
   <a href="https://github.com/chirag-433">
     <img src="https://img.shields.io/badge/GitHub-chirag--433-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
-  <a href="https://www.linkedin.com/in/chirag-anand/">
+  <a href="https://www.linkedin.com/in/chirag-anand-b85141241/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
 </p>
