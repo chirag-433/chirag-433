@@ -44,9 +44,7 @@ CLI tools · Developer tools · Open source
   <img height="165" src="./profile/top-langs.svg" alt="Top languages">
 </p>
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=chirag-433&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity">
-</p>
+
 
 ---
 
