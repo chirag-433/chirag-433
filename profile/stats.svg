@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Chirag Anand&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Commits  : 210, Total PRs: 45, Total Issues: 2, Contributed to (all time): 16</desc>
+        <desc id="descId">Total Commits  : 209, Total PRs: 45, Total Issues: 2, Contributed to (all time): 16</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 211.87163988236077;
+        stroke-dashoffset: 211.89674997384253;
       }
     }
   
@@ -158,7 +158,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >210</text>
+      >209</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
