@@ -18,9 +18,9 @@
 
 ### About me
 
-- 🛠️ I enjoy building useful tools and applications
-- 💻 Interested in Go, Python, developer tools, and open source
-- 🌱 Always learning by building and contributing
+-  I enjoy building useful tools and applications
+-  Interested in Go, Python, developer tools, and open source
+-  Always learning by building and contributing
 
 ### Tech I work with
 
