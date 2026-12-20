@@ -45,10 +45,4 @@ CLI tools · Developer tools · Open source
 
 
 
----
-
-<p align="center">
-  <i>Building, learning, and contributing — one commit at a time.</i>
-</p>
-
 
