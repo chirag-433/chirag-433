@@ -51,3 +51,7 @@ CLI tools · Developer tools · Open source
 <p align="center">
   <i>Building, learning, and contributing — one commit at a time.</i>
 </p>
+
+###  Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=go,python,django,postgres,docker,git,github,react)](https://skillicons.dev)
