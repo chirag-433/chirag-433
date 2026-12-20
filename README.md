@@ -26,11 +26,6 @@
 
 [![My Skills](https://skillicons.dev/icons?i=go,python,postgres,docker,git,github,react)](https://skillicons.dev)
 
-### Tech I work with
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-
 **Focus areas**  
 CLI tools · Developer tools · Open source
 
