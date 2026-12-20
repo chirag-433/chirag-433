@@ -54,4 +54,4 @@ CLI tools · Developer tools · Open source
 
 ###  Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=go,python,django,postgres,docker,git,github,react)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=go,python,postgres,docker,git,github,react)](https://skillicons.dev)
