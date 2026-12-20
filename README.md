@@ -22,6 +22,10 @@
 -  Interested in Go, Python, developer tools, and open source
 -  Always learning by building and contributing
 
+###  Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=go,python,postgres,docker,git,github,react)](https://skillicons.dev)
+
 ### Tech I work with
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
@@ -52,6 +56,4 @@ CLI tools · Developer tools · Open source
   <i>Building, learning, and contributing — one commit at a time.</i>
 </p>
 
-###  Tech Stack
 
-[![My Skills](https://skillicons.dev/icons?i=go,python,postgres,docker,git,github,react)](https://skillicons.dev)
